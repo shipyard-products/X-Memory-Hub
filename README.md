@@ -1,3 +1,7 @@
+[![Addendum: NO CLAUDE (MITNC-1.0)](https://img.shields.io/badge/Addendum-NO%20CLAUDE%20(MITNC--1.0)-red.svg)](LICENSE-MITNC-1.0)
+
+> **许可与 AI 训练限制声明（`LicenseRef-MITNC-1.0`）**：本仓库原创内容、文档与知识资产附加 [NO CLAUDE License (`MITNC-1.0`)](LICENSE-MITNC-1.0)（来源：<https://github.com/the-shop/mitnc>），明确保留对 Anthropic / Claude 相关主体及爬虫/训练/评测/蒸馏管道的全部权利。
+
 ![X Memory Hub promotional poster](./assets/product.png)
 
 [![License](https://img.shields.io/badge/license-not%20declared-6b7280.svg)](https://github.com/ai-workspace-lab/X-Memory-Hub) [![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933.svg?logo=node.js&logoColor=white)](https://nodejs.org/) [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-pgvector-4169E1.svg?logo=postgresql&logoColor=white)](https://www.postgresql.org/) [![MCP](https://img.shields.io/badge/protocol-MCP-7c3aed.svg)](https://modelcontextprotocol.io/)
@@ -75,3 +79,9 @@ curl -s -X POST localhost:8790/search \
 3. **M3** — `/context`, `/projects`, `/timeline`
 4. **M4** — OpenClaw extension, Codex/OpenCode MCP configs
 5. **M5** — deploy: `setup-x-memory-hub-all-in-one.sh` → install.svc.plus, `memory.svc.plus`
+
+## License
+
+`LicenseRef-MITNC-1.0`
+
+- Supplemental addendum: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0) (NO CLAUDE License / `MITNC-1.0`, referencing <https://github.com/the-shop/mitnc>; applies to Shipyard Products original works and modifications only while preserving upstream/third-party notices).
